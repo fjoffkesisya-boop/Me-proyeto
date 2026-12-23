@@ -1,2 +1,2 @@
 # Me-proyeto
-osutas
+osuta
